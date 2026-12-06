@@ -202,6 +202,7 @@ Linting is workspace-wide from the root, so packages carry no `lint` script.
 
 ```
 utils ──┬── log
+        ├── buttons
         ├── react ──┬── search
         ├── search  │
         └── dnd ────┘
@@ -211,6 +212,9 @@ sass-utils
 
 `sass-utils` is independent of the TypeScript graph: it ships Sass partials, not
 compiled JS, and has no package dependency on `utils`.
+
+`buttons` depends on `utils` and peers `react`. It does not bundle React. The
+action state machine is framework-agnostic; `Button` is the React binding.
 
 `search` and `dnd` should each be a framework-agnostic core plus a thin React
 binding, so the core stays usable without React.
