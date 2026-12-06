@@ -1,6 +1,6 @@
 import type { ComponentProps, ReactNode, MouseEvent } from "react";
 
-export type Variant = 'primary' | 'secondary' | 'tertiary' | 'destructive' | 'text' | {} & string;
+export type Variant = 'primary' | 'secondary' | 'destructive' | 'text' | {} & string;
 
 export const Phase = {
     Idle: 'idle',

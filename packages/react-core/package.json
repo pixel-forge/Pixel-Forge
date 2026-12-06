@@ -1,7 +1,7 @@
 {
-  "name": "@pixel-forge/buttons",
-  "version": "0.1.0",
-  "description": "React buttons that run an action and show a loader, then success or failure.",
+  "name": "@pixel-forge/react-core",
+  "version": "0.0.0",
+  "description": "Standalone React components. Button runs an action and shows a loader, then success or failure.",
   "license": "MIT",
   "type": "module",
   "sideEffects": [
@@ -10,13 +10,13 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/pixel-forge/Pixel-Forge.git",
-    "directory": "packages/buttons"
+    "directory": "packages/react-core"
   },
-  "homepage": "https://github.com/pixel-forge/Pixel-Forge/tree/main/packages/buttons#readme",
+  "homepage": "https://github.com/pixel-forge/Pixel-Forge/tree/main/packages/react-core#readme",
   "bugs": "https://github.com/pixel-forge/Pixel-Forge/issues",
   "keywords": [
-    "button",
     "react",
+    "components",
     "typescript",
     "esm"
   ],

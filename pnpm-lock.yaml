@@ -60,7 +60,13 @@ importers:
         specifier: ^4.1.11
         version: 4.1.11(@types/node@22.20.1)(@vitest/coverage-v8@4.1.11)(happy-dom@20.14.6)(vite@8.2.2(@types/node@22.20.1)(sass-embedded@1.108.2)(sass@1.108.2)(yaml@2.9.0))
 
-  packages/buttons:
+  packages/log:
+    dependencies:
+      '@pixel-forge/utils':
+        specifier: workspace:^
+        version: link:../utils
+
+  packages/react-core:
     dependencies:
       '@pixel-forge/utils':
         specifier: workspace:^
@@ -93,12 +99,6 @@ importers:
       sass-embedded:
         specifier: ^1.108.2
         version: 1.108.2
-
-  packages/log:
-    dependencies:
-      '@pixel-forge/utils':
-        specifier: workspace:^
-        version: link:../utils
 
   packages/sass-utils:
     devDependencies:

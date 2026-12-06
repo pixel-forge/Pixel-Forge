@@ -202,10 +202,9 @@ Linting is workspace-wide from the root, so packages carry no `lint` script.
 
 ```
 utils ──┬── log
-        ├── buttons
-        ├── react ──┬── search
-        ├── search  │
-        └── dnd ────┘
+        ├── react-core ── (later composed libraries)
+        ├── search
+        └── dnd
 
 sass-utils
 ```
@@ -213,13 +212,16 @@ sass-utils
 `sass-utils` is independent of the TypeScript graph: it ships Sass partials, not
 compiled JS, and has no package dependency on `utils`.
 
-`buttons` depends on `utils` and peers `react`. It does not bundle React. The
-action state machine is framework-agnostic; `Button` is the React binding.
+`react-core` is the package of standalone React components. It depends on
+`utils` and peers `react`. It does not bundle React. `Button` is the first
+component. A library that composes those components is a later package that
+depends on `react-core`. `@pixel-forge/buttons` was published as `0.1.0` and
+then removed from the repo. npm cannot rename that package.
 
 `search` and `dnd` should each be a framework-agnostic core plus a thin React
 binding, so the core stays usable without React.
 
-Stateful packages (`log`'s global config, `dnd`'s drag manager, `react`'s
+Stateful packages (`log`'s global config, `dnd`'s drag manager, `react-core`'s
 contexts) are the reason ESM-only matters beyond simplicity: a dual build lets a
 consumer load two copies with separate state, which silently breaks singletons
 and makes `useContext` return defaults.

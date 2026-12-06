@@ -1,0 +1,67 @@
+.pf-button {
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-size: inherit;
+    padding: 0.75em 1.5em;
+    border-radius: 0.5em;
+    position: relative;
+
+    .pf-button__content {
+        text-box: trim-both cap alphabetic;
+        font-size: inherit;
+    }
+
+    .pf-button__phase-content {
+        opacity: 0;
+        position: absolute;
+        inset: 0;
+
+        &:not(:empty) {
+            opacity: 1;
+        }
+    }
+
+    //Phase specific
+    &[data-phase="in-progress"] {
+        cursor: progress;
+    }
+
+    //True disabled button
+    &:disabled:not([data-phase="in-progress"]) {
+        cursor: not-allowed;
+    }
+
+    //Variant defaults
+    &[data-variant="primary"] {
+        background: #1d4ed8;
+        color: #fff;
+    }
+
+    &[data-variant="secondary"] {
+        background: #e5e7eb;
+        color: #111827;
+    }
+
+    &[data-variant="text"] {
+        background: transparent;
+    }
+
+    &[data-variant="destructive"] {
+        background: #b91c1c;
+        color: #fff;
+    }
+}
+
+.pf-button__loader {
+    @keyframes PFButtonLoader {
+        to {
+            transform: rotate(.5turn)
+        }
+    }
+    width: 50px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 8px solid;
+    border-color: #000 #0000;
+    animation: PFButtonLoader 1s infinite;
+}
