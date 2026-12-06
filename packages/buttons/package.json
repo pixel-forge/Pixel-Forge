@@ -1,6 +1,6 @@
 {
   "name": "@pixel-forge/buttons",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "React buttons that run an action and show a loader, then success or failure.",
   "license": "MIT",
   "type": "module",

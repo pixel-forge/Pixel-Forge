@@ -1,5 +1,12 @@
 # @pixel-forge/log
 
+## 0.1.1
+
+### Patch Changes
+
+- Updated dependencies [6eac26c]
+  - @pixel-forge/utils@0.3.0
+
 ## 0.1.0
 
 ### Minor Changes

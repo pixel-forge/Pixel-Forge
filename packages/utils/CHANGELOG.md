@@ -1,5 +1,11 @@
 # @pixel-forge/utils
 
+## 0.3.0
+
+### Minor Changes
+
+- 6eac26c: Add `exists` and `isPromise` on `@pixel-forge/utils/object`, `filterExists` on `@pixel-forge/utils/array`, and `joinStrings` on `@pixel-forge/utils/string`.
+
 ## 0.2.0
 
 ### Minor Changes
