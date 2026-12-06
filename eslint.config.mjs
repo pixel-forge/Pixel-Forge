@@ -40,7 +40,7 @@ export default tseslint.config(
   tseslint.configs.recommended,
   prettier,
   {
-    files: ['**/*.{ts,mts}'],
+    files: ['**/*.{ts,tsx,mts}'],
     languageOptions: {
       ecmaVersion: 2023,
       sourceType: 'module',
@@ -51,18 +51,13 @@ export default tseslint.config(
   },
   {
     // Published source only. Tests and build configs may use default exports.
-    files: ['packages/*/src/**/*.ts'],
+    files: ['packages/*/src/**/*.{ts,tsx}'],
     rules: {
       'no-restricted-syntax': ['error', ...publishedSourceRestrictions],
     },
   },
   {
-    files: [
-      '**/*.config.{ts,mts,mjs}',
-      'configs/**/*.ts',
-      'eslint.config.mjs',
-      'scripts/**/*.mjs',
-    ],
+    files: ['**/*.config.{ts,mts,mjs}', 'configs/**/*.ts', 'eslint.config.mjs', 'scripts/**/*.mjs'],
     languageOptions: {
       globals: globals.node,
     },

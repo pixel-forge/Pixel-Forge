@@ -1,0 +1,10 @@
+{
+  "extends": "../../configs/ts/tsconfig.package.json",
+  "compilerOptions": {
+    "types": ["vitest/globals"],
+    "lib": ["ES2023", "DOM"],
+    "jsx": "react-jsx"
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "__tests__/**/*.ts", "__tests__/**/*.tsx"],
+  "exclude": ["dist", "node_modules"]
+}

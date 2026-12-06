@@ -1,0 +1,61 @@
+{
+  "name": "@pixel-forge/buttons",
+  "version": "0.0.0",
+  "description": "React buttons that run an action and show a loader, then success or failure.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixel-forge/Pixel-Forge.git",
+    "directory": "packages/buttons"
+  },
+  "homepage": "https://github.com/pixel-forge/Pixel-Forge/tree/main/packages/buttons#readme",
+  "bugs": "https://github.com/pixel-forge/Pixel-Forge/issues",
+  "keywords": [
+    "button",
+    "react",
+    "typescript",
+    "esm"
+  ],
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rimraf dist",
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@tsdown/css": "0.22.14",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "happy-dom": "^20.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sass-embedded": "^1.108.2"
+  },
+  "dependencies": {
+    "@pixel-forge/utils": "workspace:^"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./button": "./dist/button/index.js"
+  }
+}

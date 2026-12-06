@@ -12,6 +12,7 @@ export default defineConfig((inline) => {
       'timing/index': 'src/timing/index.ts',
       'types/index': 'src/types/index.ts',
       'color/index': 'src/color/index.ts',
+      'string/index': 'src/string/index.ts',
     },
     format: ['esm'],
     platform: 'neutral',
