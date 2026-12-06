@@ -12,7 +12,11 @@ describe('Button', () => {
     });
 
     render(
-      <Button variant="primary" onClick={() => gate}>
+      <Button
+        variant="primary"
+        phaseRenderer={{ onSuccess: () => 'Saved' }}
+        onClick={() => gate}
+      >
         Save
       </Button>,
     );
