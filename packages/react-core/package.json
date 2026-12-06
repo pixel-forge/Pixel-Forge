@@ -1,6 +1,6 @@
 {
   "name": "@pixel-forge/react-core",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Standalone React components. Button runs an action and shows a loader, then success or failure.",
   "license": "MIT",
   "type": "module",
