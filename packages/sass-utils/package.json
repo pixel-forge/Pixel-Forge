@@ -45,6 +45,10 @@
       "sass": "./src/layouts/_index.scss",
       "default": "./src/layouts/_index.scss"
     },
+    "./mouse-interaction": {
+      "sass": "./src/mouse-interaction/_index.scss",
+      "default": "./src/mouse-interaction/_index.scss"
+    },
     "./package.json": "./package.json"
   },
   "publishConfig": {

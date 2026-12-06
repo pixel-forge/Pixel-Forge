@@ -1,0 +1,18 @@
+@use './mi-property' as Property;
+
+/// Applies `color` based on mouse interactive pseudo-classes.
+///
+/// `$hover` defaults to `$color`. `$active` defaults to `$hover`.
+///
+/// @param {Color} $color - Value for `color`
+/// @param {Color} $hover [$color] - Value for `color` on hover
+/// @param {Color} $active [$hover] - Value for `color` on active
+///
+/// @example scss
+///   .btn { @include mouse-interactive-color(blue); }
+///   .btn-alert {
+///     @include mouse-interactive-color(blue, darkblue, navy);
+///   }
+@mixin mouse-interactive-color($color, $hover: $color, $active: $hover) {
+  @include Property.mouse-interactive-property(color, $color, $hover, $active);
+}

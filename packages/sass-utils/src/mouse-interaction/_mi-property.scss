@@ -1,0 +1,14 @@
+/// Writes one property for the base state, `:hover`, and `:active`.
+///
+/// Not forwarded. Public mixins pass the property name.
+@mixin mouse-interactive-property($property, $base, $hover, $active) {
+  #{$property}: $base;
+
+  &:hover {
+    #{$property}: $hover;
+  }
+
+  &:active {
+    #{$property}: $active;
+  }
+}
