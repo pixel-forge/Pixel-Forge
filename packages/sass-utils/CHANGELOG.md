@@ -1,5 +1,11 @@
 # @pixel-forge/sass-utils
 
+## 0.3.0
+
+### Minor Changes
+
+- Add the `mouse-interaction` subpath. `mouse-interactive-background-color`, `mouse-interactive-color`, and `mouse-interactive-border-color` set a base color, then `:hover` and `:active`. Hover defaults to the base color, and active defaults to hover.
+
 ## 0.2.0
 
 ### Minor Changes
