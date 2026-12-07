@@ -1,7 +1,7 @@
 import { act } from 'react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { Button } from '../../src/button';
+import { Button } from '../../src/Button';
 
 describe('Button', () => {
   it('shows in-progress and then success while an action promise settles', async () => {
