@@ -1,7 +1,7 @@
 {
   "name": "@pixel-forge/react-core",
   "version": "0.1.0",
-  "description": "Standalone React components. Button runs an action and shows a loader, then success or failure.",
+  "description": "Standalone React components: Button, Input, and TextArea. Each component is its own entry.",
   "license": "MIT",
   "type": "module",
   "sideEffects": [
@@ -49,13 +49,16 @@
     "happy-dom": "^20.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "sass-embedded": "^1.108.2"
+    "sass-embedded": "^1.108.2",
+    "@pixel-forge/sass-utils": "workspace:^"
   },
   "dependencies": {
     "@pixel-forge/utils": "workspace:^"
   },
   "exports": {
-    "./package.json": "./package.json",
-    "./button": "./dist/button/index.js"
+    "./Button": "./dist/Button/index.js",
+    "./Input": "./dist/Input/index.js",
+    "./TextArea": "./dist/TextArea/index.js",
+    "./package.json": "./package.json"
   }
 }

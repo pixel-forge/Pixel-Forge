@@ -1,0 +1,39 @@
+@use '@pixel-forge/sass-utils/color' as C;
+
+.pf-input {
+  $color-border-base: #8492a6;
+  $color-border-focus: #2563eb;
+
+  all: unset;
+  //Sizing
+  box-sizing: border-box;
+  width: 100%;
+  padding: 4px 8px;
+  //Font
+  font: inherit;
+  font-size: 1rem;
+  //Coloration
+  color: #0f172a;
+  background: #fff;
+  //Border
+  border: 1px solid $color-border-base;
+  border-radius: 8px;
+  //Animation
+  transition: border-color 100ms, box-shadow 100ms, background-color 100ms;
+  cursor: text;
+
+  &::placeholder {
+    color: $color-border-base;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $color-border-focus;
+    box-shadow: 0 0 0 3px C.colorWithAlpha($color-border-focus, 0.25);
+  }
+
+  &:disabled {
+    background: C.colorWithAlpha($color-border-base, 0.1);
+    cursor: not-allowed;
+  }
+}

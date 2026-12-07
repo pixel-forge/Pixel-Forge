@@ -11,9 +11,21 @@ so installing the package and importing one component does not pull in the rest.
 npm i @pixel-forge/react-core react
 ```
 
+There is no root entry. Import the component you need:
+
 ```tsx
-import { Button } from '@pixel-forge/react-core/button';
+import { Button } from '@pixel-forge/react-core/Button';
+import { Input } from '@pixel-forge/react-core/Input';
+import { TextArea } from '@pixel-forge/react-core/TextArea';
 ```
+
+| Subpath    | Exposes                                                                 |
+| ---------- | ----------------------------------------------------------------------- |
+| `Button`   | Action button. Shows in-progress, then success or failure.             |
+| `Input`    | Text input. `Input.Email`, `Input.Password`, `Input.Search`, `Input.Tel`, `Input.URL`, and `Input.Number` set a default `type`. Your props override those defaults. |
+| `TextArea` | Multiline text input. Grows with its content.                          |
+
+`0.1.0` exported Button from `@pixel-forge/react-core/button`. That path is now `Button`.
 
 ## Requirements
 
