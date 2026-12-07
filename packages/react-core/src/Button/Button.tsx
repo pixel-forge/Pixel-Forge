@@ -49,7 +49,7 @@ export const Button: FC<Props> = ({
   };
 
   const inProgress = phase === Phase.InProgress;
-  const _className = joinStrings(['pf-Button', className]);
+  const _className = joinStrings(['pf-button', className]);
   return (
     <button
       {...rest}

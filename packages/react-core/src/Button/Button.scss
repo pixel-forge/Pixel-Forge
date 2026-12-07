@@ -26,7 +26,7 @@
         cursor: progress;
     }
 
-    //True disabled Button
+    //True disabled button
     &:disabled:not([data-phase="in-progress"]) {
         cursor: not-allowed;
     }
