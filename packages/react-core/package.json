@@ -1,6 +1,6 @@
 {
   "name": "@pixel-forge/react-core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Standalone React components: Button, Input, and TextArea. Each component is its own entry.",
   "license": "MIT",
   "type": "module",
